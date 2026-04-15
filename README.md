@@ -18,6 +18,8 @@ This lab was completed as part of a Routing and Switching course and represents 
 ---
 
 ## Network Topology
+
+```
 NAT1
  |
 R1 (Cisco 3725)
@@ -29,6 +31,7 @@ R1 (Cisco 3725)
      ├── PC4 (192.168.2.2)
      ├── PC5 (192.168.2.3)
      └── PC6 (192.168.2.4)
+```
 
 ### IP Addressing
 | Device | IP Address | Subnet Mask | Gateway |
