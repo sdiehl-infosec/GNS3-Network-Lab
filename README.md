@@ -5,7 +5,9 @@ This project demonstrates the design, configuration, and testing of a simulated 
 
 This lab was completed as part of a Routing and Switching course and represents hands-on application of networking concepts including inter-network routing, Network Address Translation (NAT), and live packet analysis using Wireshark.
 
----
+> ⚠️ **Work in Progress** — Topology diagram with IP annotations and 
+> supporting documentation files are being added. Last updated: April 2026.
+
 
 ## Technologies Used
 - **GNS3** v2.2.57 — Network emulation platform
